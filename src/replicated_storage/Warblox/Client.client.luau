@@ -1,0 +1,1 @@
+require(script.parent).Initialize()
